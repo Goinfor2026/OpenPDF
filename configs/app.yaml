@@ -1,0 +1,40 @@
+mode: realtime
+
+llm:
+  provider: openai_compatible
+  model: qwen3.5-plus
+  base_url: https://dashscope.aliyuncs.com/compatible-mode/v1
+  api_key_env: QWenPDF
+  temperature: 0.1
+  max_retries: 3
+  timeout_seconds: 120
+
+render:
+  dpi: 300
+  max_pages: 1
+
+output:
+  box_color: [1, 0, 0]
+  box_width: 1
+  annotated_dir_suffix: "\uFF08\u5DF2\u6807\u6CE8\uFF09"
+  sorted_dir_suffix: "\uFF08\u5DF2\u6392\u5E8F\uFF09"
+
+sort:
+  ncs_config: configs/ncs_journals.yaml
+  ccf_journal_config: configs/ccf_journal.yaml
+  ccf_conference_config: configs/ccf_conference.yaml
+  weights:
+    author: 0.30
+    ncs_main: 0.20
+    ccf: 0.15
+    impact_factor: 0.20
+    ncs_sub: 0.10
+    citation: 0.05
+  conference_weights:
+    author: 0.30
+    ccf: 0.50
+    year: 0.20
+
+batch:
+  completion_window: 24h
+  poll_interval_seconds: 10

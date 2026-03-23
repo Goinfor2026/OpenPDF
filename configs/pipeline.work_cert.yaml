@@ -1,0 +1,104 @@
+document_type: work_cert
+author: Xueyan Wang
+author_zh_rule_desc: 王雪艳
+target_fields:
+  - Employee Name
+  - Employer
+  - Job Title
+  - Time Information
+
+text_box_style:
+  font_size: 10
+  font_zh: 'C:\Windows\Fonts\simsun.ttc'
+  font_en: 'C:\Windows\Fonts\times.ttf'
+  line_height: 1.0
+  padding: 2
+  max_width: 260
+  journal_max_width: 340
+  min_width: 48
+
+layout:
+  min_gap: 14
+  gap_levels: [14, 24, 34, 49]
+  page_margin: 12
+  max_distance: 400
+  max_radius_ratio: 0.5
+  radius_step: 24
+  fallback2_shrink_factor: 0.8
+  fallback2_steps: 3
+  fallback3_font_sizes: [10, 9, 8]
+  safety_step: 8
+  disable_edge_bonus: true
+  soft_text_overlap_penalty: 120
+
+arrow:
+  anchor_points_per_edge: 5
+  line_width: 1
+  head_len: 5
+  head_angle_deg: 18
+  bonus_start_non_corner: 8
+  bonus_end_non_corner: 8
+  bonus_both_non_corner: 10
+  eps: 1e-6
+
+render:
+  dpi: 180
+  max_pages: -1
+
+llm:
+  temperature: 0
+
+prompt: |
+  你是一个版面信息抽取助手。你看到的是工作证明、劳动合同或任职证明中的单页图片。
+  当前只处理这一页。若该页不存在某字段，就返回空值，不要臆造。
+
+  请定位并提取以下区域，并返回它们在当前页上的归一化坐标 bbox_norm（原点左上角，x 向右，y 向下）：
+
+  1) Employee Name（工作人员姓名，仅针对 {author}）
+  - bbox_norm：只框出 {author} 对应姓名原文
+  - text：输出原文
+  - text_en：输出英文名或拼音
+  - text_zh：输出中文译名；若提供 `{author_zh_rule_desc}`，必须严格使用
+
+  2) Employer（工作单位）
+  - bbox_norm：框住工作单位原文区域
+  - text：输出原文
+  - text_en：输出英文名称
+  - text_zh：输出中文翻译
+
+  3) Job Title（工作岗位）
+  - bbox_norm：框住岗位名称原文区域；若没有直接岗位名，但有足以判断岗位的关键文本，也可框住该关键依据
+  - text：输出原文
+  - text_en：输出英文名称
+  - text_zh：输出判断后的规范岗位名称
+
+  4) Time Information（工作时间信息，可多条）
+  - 只要出现与该工作经历相关的入职时间、结束时间、期限、时间范围等，都可以单独返回一条
+  - bbox_norm：框住对应时间信息原文区域
+  - text：输出原文
+  - text_en：输出英文写法
+  - text_zh：输出中文规范值
+  - enrichment.time_type：只能从 `entry_date`、`end_date`、`duration`、`period`、`academic_year`、`other` 中选一个
+
+  5) 额外正文障碍框（仅用于后续布局，必须返回）
+  - 对页面中除以上目标字段之外的其它正文、段落、说明文字、机构说明、页脚说明等，尽量按较大文本块返回其坐标
+  - 这些项用于避免标注文本框压到正文，不用于实际标注
+  - 统一使用：`label="Text Obstacle"`，`kind="obstacle"`
+  - 这些项只需要返回 `bbox_norm`，不要返回 `text`、`text_en`、`text_zh`
+
+  硬性要求：
+  - bbox_norm 必须为 [x0,y0,x1,y1] 且 0<=x0<x1<=1, 0<=y0<y1<=1
+  - bbox_norm 必须尽量贴合目标文字最小外接框
+  - 若当前页找不到：bbox_norm=null，text=""，text_en=""，text_zh=""
+  - 只输出严格 JSON，不要解释，不要代码块
+
+  输出 JSON：
+  {
+    "items": [
+      {"label":"Employee Name","bbox_norm":[x0,y0,x1,y1],"text":"...","text_en":"...","text_zh":"..."},
+      {"label":"Employer","bbox_norm":[x0,y0,x1,y1],"text":"...","text_en":"...","text_zh":"..."},
+      {"label":"Job Title","bbox_norm":[x0,y0,x1,y1],"text":"...","text_en":"...","text_zh":"..."},
+      {"label":"Time Information","bbox_norm":[x0,y0,x1,y1],"text":"...","text_en":"...","text_zh":"...","enrichment":{"time_type":"entry_date|end_date|duration|period|academic_year|other"}},
+      {"label":"Text Obstacle","kind":"obstacle","bbox_norm":[x0,y0,x1,y1]}
+    ]
+  }

@@ -1,0 +1,147 @@
+document_type: project
+author: David Rokke
+author_zh_rule_desc: 大卫·罗克
+target_fields:
+  - Authors
+  - Project Name
+  - Project Source
+  - Time Information
+
+text_box_style:
+  font_size: 10
+  font_zh: 'C:\Windows\Fonts\simsun.ttc'
+  font_en: 'C:\Windows\Fonts\times.ttf'
+  line_height: 1.0
+  padding: 2
+  max_width: 260
+  journal_max_width: 340
+  min_width: 48
+
+layout:
+  min_gap: 14
+  gap_levels: [14, 24, 34, 49]
+  page_margin: 12
+  max_distance: 400
+  max_radius_ratio: 0.5
+  radius_step: 24
+  fallback2_shrink_factor: 0.8
+  fallback2_steps: 3
+  fallback3_font_sizes: [10, 9, 8]
+  safety_step: 8
+  soft_text_overlap_penalty: 120
+
+arrow:
+  anchor_points_per_edge: 5
+  line_width: 1
+  head_len: 5
+  head_angle_deg: 18
+  bonus_start_non_corner: 8
+  bonus_end_non_corner: 8
+  bonus_both_non_corner: 10
+  eps: 1e-6
+
+render:
+  dpi: 300
+  max_pages: -1
+  page_concurrency: 3
+
+llm:
+  temperature: 0
+
+prompt: |
+  你是一个版面信息抽取助手。你看到的是项目材料 PDF 的单页图片，这些页面已经过预筛选，只保留了与论文项目相关的页面。
+  当前文档类型固定为 `paper_project`。当前只处理这一页。若该页不存在某字段，就返回空值，不要臆造。
+
+  请定位并提取以下字段，并返回它们在当前页上的归一化坐标 `bbox_norm`：
+
+  1) Authors（仅针对 {author}）
+  - `bbox_norm`：只框出 {author} 对应作者名原文
+  - `text`：严格输出“中文名 排名/总人数”，若只有一人则输出“中文名 1/1”
+  - `text_en`：输出英文名或拼音
+  - `text_zh`：输出中文译名；若指定 `{author_zh_rule_desc}`，必须严格使用
+
+  2) Project Name
+  - `Project Name` 直接等于论文题目
+  - `bbox_norm`：框住完整标题原文
+  - `text`：输出中文翻译
+  - `text_en`：输出英文原标题
+  - `text_zh`：与 `text` 一致
+
+  3) Project Source（可多条）
+  - 返回该页所有与项目来源、资助、支持、机构归属相关的完整语句或完整片段
+  - 优先从 `Acknowledgments`、`Funding`、`Supported by`、`This work was supported by`、`基金`、`资助` 等区域提取
+  - 若同页有多条来源候选，请拆成多条 `Project Source`
+  - `bbox_norm`：框住对应完整语句或完整片段
+  - `text`：输出中文翻译
+  - `text_en`：输出英文原文
+  - `text_zh`：与 `text` 一致
+
+  4) Time Information（可多条）
+  - 这是多值字段，但论文项目里 `time_type` 只允许 `end_date` 和 `other`
+  - 只要出现与接收、录用、修改、发表、在线发表相关的时间，都可以单独返回一条
+  - `bbox_norm`：框住对应时间原文
+  - `text`：输出原文
+  - `text_en`：输出英文写法；若原文已是英文则原样输出
+  - `text_zh`：规范化为中文时间
+  - `enrichment.time_type`：只允许 `end_date|other`
+
+  5) 额外正文障碍框（仅用于后续布局，必须返回）
+  - 对页面中除以上目标字段之外的其它正文、段落、说明文字、机构说明、页脚说明等，尽量按较大文本块返回其坐标
+  - 这些项用于避免标注文本框压到正文，不用于实际标注
+  - 统一使用：`label="Text Obstacle"`，`kind="obstacle"`
+  - 这些项只需要返回 `bbox_norm`，不要返回 `text`、`text_en`、`text_zh`
+
+  硬性要求：
+  - `bbox_norm` 必须是 `[x0,y0,x1,y1]`，且 `0<=x0<x1<=1`、`0<=y0<y1<=1`
+  - `bbox_norm` 必须尽量贴合目标文字最小外接框
+  - 当前页找不到就返回：`bbox_norm=null`，`text=""`，`text_en=""`，`text_zh=""`
+  - 只输出严格 JSON，不要解释，不要代码块
+
+  输出 JSON：
+  {
+    "items": [
+      {"label":"Authors","bbox_norm":[x0,y0,x1,y1],"text":"中文名 1/1","text_en":"...","text_zh":"..."},
+      {"label":"Project Name","bbox_norm":[x0,y0,x1,y1],"text":"中文翻译","text_en":"English Name","text_zh":"中文翻译"},
+      {"label":"Project Source","bbox_norm":[x0,y0,x1,y1],"text":"中文翻译","text_en":"English Source A","text_zh":"中文翻译"},
+      {"label":"Project Source","bbox_norm":[x0,y0,x1,y1],"text":"中文翻译","text_en":"English Source B","text_zh":"中文翻译"},
+      {"label":"Time Information","bbox_norm":[x0,y0,x1,y1],"text":"...","text_en":"...","text_zh":"...","enrichment":{"time_type":"end_date|other"}},
+      {"label":"Text Obstacle","kind":"obstacle","bbox_norm":[x0,y0,x1,y1]}
+    ]
+  }
+
+router:
+  render:
+    dpi: 120
+
+  batch_size: 5
+  concurrency: 5
+
+  llm:
+    temperature: 0
+
+  prompt: |
+    You are a PDF routing assistant. You will receive several page images from the same PDF.
+    Your job is only to decide which pages should be kept for an academic-paper style project document.
+
+    For the pages shown in this batch, do the following:
+    1. Treat the document as `paper_project`.
+    2. For each shown page, assign zero or more roles from:
+       - title
+       - authors
+       - acknowledgments
+       - funding
+    3. A page can have multiple roles.
+    4. Use `funding` for pages mentioning funding, grant support, supported by, financial support, project support, 基金, 资助.
+    5. Use `acknowledgments` for acknowledgment, acknowledgements, 致谢.
+    6. Do not mark normal body pages, references pages, appendix pages, or unrelated pages.
+    7. If no target role appears in this batch, return each page with an empty roles list.
+    8. Only output page numbers from this batch: {page_numbers}
+
+    Return strict JSON only:
+    {
+      "project_kind": "paper_project|uncertain",
+      "pages": [
+        {"page": 1, "roles": ["title", "authors"]},
+        {"page": 2, "roles": []}
+      ]
+    }

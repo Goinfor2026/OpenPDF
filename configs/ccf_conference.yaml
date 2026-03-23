@@ -1,0 +1,788 @@
+version: CCF-2026-03
+document_type: conference
+source_pdf: runs/workspace/ccf_2026_v7.pdf
+tiers:
+  A:
+  - short: AAAI
+    full: AAAI Conference on Artificial Intelligence
+  - short: ACL
+    full: Annual Meeting of the Association for Computational Linguistics ACL
+  - short: ACM MM
+    full: ACM International Conference on Multimedia
+  - short: ASE
+    full: International Conference on Automated Software Engineering
+  - short: ASPLOS
+    full: International Conference on Architectural Support for Programming Languages
+      and Operating Systems
+  - short: CAV
+    full: International Conference on Computer Aided Verification
+  - short: CCS
+    full: ACM Conference on Computer and Communications Security
+  - short: CHI
+    full: ACM Conference on Human Factors in Computing Systems
+  - short: CRYPTO
+    full: International Cryptology Conference
+  - short: CSCW
+    full: ACM Conference On Computer-Supported Cooperative Work And Social Computing
+  - short: CVPR
+    full: IEEE/CVF Computer Vision and Pattern Recognition Conference
+  - short: DAC
+    full: Design Automation Conference
+  - short: EUROCRYPT
+    full: International Conference on the Theory and Applications of Cryptographic
+      Techniques
+  - short: EuroSys
+    full: European Conference on Computer Systems
+  - short: FAST
+    full: USENIX Conference on File and Storage Technologies
+  - short: FM
+    full: International Symposium on Formal Methods FME
+  - short: FOCS
+    full: IEEE Annual Symposium on Foundations of Computer Science
+  - short: FSE
+    full: ACM International Conference on the Foundations of Software Engineering
+  - short: HPCA
+    full: IEEE International Symposium on High Performance Computer Architecture
+  - short: HPDC
+    full: The International ACM Symposium on High-Performance Parallel and Distributed
+      Computing
+  - short: ICCV
+    full: International Conference on Computer Vision
+  - short: ICDE
+    full: IEEE International Conference on Data Engineering
+  - short: ICLR
+    full: International Conference on Learning Representations OpenReview
+  - short: ICML
+    full: International Conference on Machine Learning
+  - short: ICSE
+    full: International Conference on Software Engineering
+  - short: IEEE VIS
+    full: IEEE Visualization Conference
+  - short: INFOCOM
+    full: IEEE International Conference on Computer Communications
+  - short: ISCA
+    full: International Symposium on Computer Architecture
+  - short: ISSTA
+    full: International Symposium on Software Testing and Analysis
+  - short: LICS
+    full: ACM/IEEE Symposium on Logic in Computer Science
+  - short: MICRO
+    full: IEEE/ACM International Symposium on Microarchitecture
+  - short: MobiCom
+    full: ACM International Conference on Mobile Computing and Networking
+  - short: NDSS
+    full: Network and Distributed System Security Symposium ISOC
+  - short: NeurIPS
+    full: Conference on Neural Information Processing Systems
+  - short: NSDI
+    full: Symposium on Network System Design and Implementation
+  - short: OOPSLA
+    full: Conference on Object-Oriented Programming Systems, Languages, and Applications
+  - short: OSDI
+    full: USENIX Symposium on Operating Systems Design and Implementation
+  - short: PLDI
+    full: ACM SIGPLAN Conference on Programming Language Design and Implementation
+  - short: POPL
+    full: ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages
+  - short: PPoPP
+    full: ACM SIGPLAN Symposium on Principles & Practice of Parallel Programming
+  - short: RTSS
+    full: IEEE Real-Time Systems Symposium
+  - short: S&P
+    full: IEEE Symposium on Security and Privacy
+  - short: SC
+    full: International Conference for High Performance Computing, Networking, Storage,
+      and Analysis
+  - short: SIGCOMM
+    full: ACM International Conference on Applications, Technologies, Architectures,
+      and Protocols for Computer Communication
+  - short: SIGGRAPH
+    full: ACM Special Interest Group on Computer Graphics
+  - short: SIGIR
+    full: International ACM SIGIR Conference on Research and Development in Information
+      Retrieval
+  - short: SIGKDD
+    full: ACM SIGKDD Conference on Knowledge Discovery and Data Mining
+  - short: SIGMOD
+    full: ACM SIGMOD Conference
+  - short: SODA
+    full: ACM-SIAM Symposium on Discrete Algorithms
+  - short: SOSP
+    full: ACM Symposium on Operating Systems Principles
+  - short: STOC
+    full: ACM Symposium on the Theory of Computing
+  - short: UbiComp
+    full: ACM international joint conference on Pervasive and Ubiquitous Computing
+  - short: UIST
+    full: ACM Symposium on User Interface Software and Technology
+  - short: USENIX Security
+    full: USENIX Security Symposium Association
+  - short: VLDB
+    full: International Conference on Very Large Data Bases Morgan Kaufmann
+  - short: VR
+    full: IEEE Virtual Reality
+  - short: WWW
+    full: International World Wide Web Conference
+  B:
+  - short: AAMAS
+    full: Autonomous Agents and Multi-Agent Systems
+  - short: ACSAC
+    full: Annual Computer Security Applications Conference
+  - short: ASIACRYPT
+    full: Annual International Conference on the Theory and Application of Cryptology
+      and Information Security
+  - short: BIBM
+    full: IEEE International Conference on Bioinformatics and Biomedicine
+  - short: CADE
+    full: Conference on Automated Deduction
+  - short: CAiSE
+    full: International Conference on Advanced Information Systems Engineering
+  - short: CC
+    full: International Conference on Compiler Construction
+  - short: CCC
+    full: Conference on Computational Complexity
+  - short: CGO
+    full: The International Symposium on Code Generation and Optimization
+  - short: CHES
+    full: International Conference on Cryptographic Hardware and Embedded Systems
+  - short: CLUSTER
+    full: IEEE International Conference on Cluster Computing
+  - short: COCOON
+    full: International Computing and Combinatorics Conference
+  - short: CODES+ ISSS
+    full: International Conference on Hardware/Software Co-design and System Synthesis
+  - short: CogSci
+    full: Annual Meeting of the Cognitive Science Society Psychology Press
+  - short: COLING
+    full: International Conference on Computational Linguistics International Committee
+      on Computational Linguistics
+  - short: COLT
+    full: Annual Conference on Computational Learning Theory
+  - short: Computational
+    full: ''
+  - short: CONCUR
+    full: International Conference on Concurrency Theory
+  - short: CoNEXT
+    full: ACM International Conference on Emerging Networking Experiments and Technologies
+  - short: CP
+    full: International Conference on Principles and Practice of Constraint Programming
+  - short: CSFW
+    full: IEEE Computer Security Foundations Workshop
+  - short: CVIU
+    full: Computer Vision and Image Understanding
+  - short: DATE
+    full: Design, Automation & Test in Europe
+  - short: DCC
+    full: Data Compression Conference
+  - short: DKE
+    full: Data & Knowledge Engineering
+  - short: DSN
+    full: International Conference on Dependable Systems and Networks IFIP
+  - short: ECAI
+    full: European Conference on Artificial Intelligence
+  - short: ECCV
+    full: European Conference on Computer Vision
+  - short: ECOOP
+    full: European Conference on Object-Oriented Programming AITO
+  - short: ECSCW
+    full: European Conference on Computer Supported Cooperative Work
+  - short: EGSR
+    full: Eurographics Symposium on Rendering Wiley/ Blackwell
+  - short: EMNLP
+    full: Conference on Empirical Methods in Natural Language Processing ACL
+  - short: EMSOFT
+    full: International Conference on Embedded Software IEEE/ACM /IFIP
+  - short: ESA
+    full: European Symposium on Algorithms
+  - short: ESEM
+    full: International Symposium on Empirical Software Engineering and Measurement
+  - short: ESORICS
+    full: European Symposium on Research in Computer Security
+  - short: ETAPS
+    full: European Joint Conferences on Theory and Practice of Software
+  - short: Euro-Par
+    full: European Conference on Parallel and Distributed Computing
+  - short: Eurographics
+    full: Annual Conference of the European Association for Computer Graphics Wiley/
+      Blackwell
+  - short: EuroVis
+    full: Eurographics Conference on Visualization
+  - short: Evolutionary
+    full: ''
+  - short: FMCAD
+    full: Formal Methods in Computer-Aided Design
+  - short: FPGA
+    full: ACM/SIGDA International Symposium on Field-Programmable Gate Arrays
+  - short: FSE
+    full: Fast Software Encryption
+  - short: GROUP
+    full: ACM International Conference on Supporting Group Work
+  - short: HiPEAC
+    full: International Conference on High Performance and Embedded Architectures
+      and Compilers
+  - short: HOT CHIPS
+    full: 'Hot Chips: A Symposium on High Performance Chips'
+  - short: HotOS
+    full: USENIX Workshop on Hot Topics in Operating Systems
+  - short: HSCC
+    full: 'International Conference on Hybrid Systems: Computation and Control Springer'
+  - short: I3D
+    full: ACM SIGGRAPH Symposium on Interactive 3D Graphics and Games
+  - short: ICALP
+    full: International Colloquium on Automata, Languages and Programming
+  - short: ICAPS
+    full: International Conference on Automated Planning and Scheduling
+  - short: ICASSP
+    full: IEEE International Conference on Acoustics, Speech and Signal Processing
+  - short: ICCAD
+    full: International Conference on Computer-Aided Design
+  - short: ICCBR
+    full: International Conference on Case-Based Reasoning
+  - short: ICCD
+    full: International Conference on Computer Design
+  - short: ICDCS
+    full: IEEE International Conference on Distributed Computing Systems
+  - short: ICFP
+    full: ACM SIGPLAN International Conference on Function Programming
+  - short: ICME
+    full: IEEE International Conference on Multimedia & Expo
+  - short: ICMR
+    full: ACM SIGMM International Conference on Multimedia Retrieval
+  - short: ICNP
+    full: IEEE International Conference on Network Protocols
+  - short: ICPC
+    full: IEEE International Conference on Program Comprehension
+  - short: ICPP
+    full: International Conference on Parallel Processing
+  - short: ICRA
+    full: IEEE International Conference on Robotics and Automation
+  - short: ICS
+    full: International Conference on Supercomputing
+  - short: ICSME
+    full: International Conference on Software Maintenance and Evolution
+  - short: ICSOC
+    full: International Conference on Service Oriented Computing
+  - short: ICWS
+    full: IEEE International Conference on Web Services
+  - short: ICWSM
+    full: The International AAAI Conference on Web and Social Media
+  - short: IJAR
+    full: International Journal of Approximate Reasoning
+  - short: IJCAI
+    full: International Joint Conference on Artificial Intelligence Morgan Kaufmann
+  - short: IMC
+    full: ACM Internet Measurement Conference ACM
+  - short: INTER- SPEECH
+    full: Conference of the International Speech Communication Association ISCA
+  - short: IPDPS
+    full: IEEE International Parallel & Distributed Processing Symposium
+  - short: IPSN
+    full: International Conference on Information Processing in Sensor Networks
+  - short: ISCAS
+    full: IEEE International Symposium on Circuits and Systems
+  - short: ISMAR
+    full: International Symposium on Mixed and Augmented Reality
+  - short: ISMB
+    full: International conference on Intelligent Systems for Molecular Biology Journals
+  - short: ISS
+    full: ACM International Conference on Interactive Surfaces and Spaces
+  - short: ISSRE
+    full: IEEE International Symposium on Software Reliability Engineering
+  - short: ITC
+    full: International Test Conference
+  - short: IUI
+    full: ACM International Conference on Intelligent User Interfaces
+  - short: IWQoS
+    full: IEEE/ACM International Workshop on Quality of Service
+  - short: KR
+    full: International Conference on Principles of Knowledge Representation and Reasoning
+      Morgan Kaufmann
+  - short: LCTES
+    full: ACM SIGPLAN/SIGBED International Conference on Languages, Compilers and
+      Tools for Embedded Systems
+  - short: LISA
+    full: Large Installation System Administration Conference
+  - short: MICCAI
+    full: International Conference on Medical Image Computing and Computer-Assisted
+      Intervention
+  - short: Middleware
+    full: International Middleware Conference ACM/IFIP
+  - short: MobiHoc
+    full: International Symposium on Theory, Algorithmic Foundations, and Protocol
+      Design for Mobile Networks and Mobile Computing
+  - short: MobileHCI
+    full: ACM International Conference on Mobile Human- Computer Interaction
+  - short: MobiSys
+    full: ACM International Conference on Mobile Systems, Applications, and Services
+  - short: MoDELS
+    full: ACM/IEEE International Conference on Model Driven EngineeringLanguages and
+      Systems
+  - short: MSST
+    full: Mass Storage Systems and Technologies
+  - short: NAACL
+    full: North American Chapter of the Association for Computational Linguistics
+      Association for Computational Linguistics
+  - short: NOSSDAV
+    full: International Workshop on Network and Operating System Support for Digital
+      Audio and Video
+  - short: PACT
+    full: International Conference on Parallel Architectures and Compilation Techniques
+  - short: PERCOM
+    full: IEEE International Conference on Pervasive Computing and Communications
+  - short: Performance
+    full: International Symposium on Computer Performance, Modeling, Measurements
+      and Evaluation
+  - short: PG
+    full: Pacific Conference onComputer Graphics and Applications Wiley/ Blackwell
+  - short: PKC
+    full: International Workshop on Practice and Theory in Public Key Cryptography
+  - short: PODC
+    full: ACM Symposium on Principles of Distributed Computing
+  - short: PPSN
+    full: Parallel Problem Solving from Nature
+  - short: RAID
+    full: International Symposium on Recent Advances in Intrusion Detection
+  - short: RE
+    full: IEEE International Requirements Engineering Conference
+  - short: RECOMB
+    full: Annual International Conference on Research in Computational Molecular Biology
+  - short: RTAS
+    full: IEEE Real-Time and Embedded Technology and Applications Symposium
+  - short: SANER
+    full: IEEE International Conference on Software Analysis, Evolution, and Reengineering
+  - short: SAS
+    full: International Static Analysis Symposium
+  - short: SAT
+    full: International Conference on Theory and Applications of Satisfiability Testing
+  - short: SCA
+    full: ACM SIGGRAPH/Eurographics Symposium on Computer Animation
+  - short: SECON
+    full: IEEE International Conference on Sensing, Communication, and Networking
+  - short: SenSys
+    full: ACM Conference on Embedded Networked Sensor Systems
+  - short: SGP
+    full: Eurographics Symposium on Geometry Processing Wiley/ Blackwell
+  - short: SIG- METRICS
+    full: International Conference on Measurement and Modeling of Computer Systems
+  - short: SoCC
+    full: ACM Symposium on Cloud Computing
+  - short: SoCG
+    full: International Symposium on Computational Geometry
+  - short: SPAA
+    full: ACM Symposium on Parallelism in Algorithms and Architectures
+  - short: SPM
+    full: Symposium on Solid and Physical Modeling SMA
+  - short: SRDS
+    full: IEEE International Symposium on Reliable Distributed Systems
+  - short: TAC
+    full: IEEE Transactions on Affective Computing
+  - short: TAP
+    full: ACM Transactions on Applied Perception
+  - short: TASLP
+    full: IEEE/ACM Transactions on Audio, Speech and Language Processing
+  - short: TCC
+    full: Theory of Cryptography Conference
+  - short: TEC
+    full: IEEE Transactions on Evolutionary Computation
+  - short: TFS
+    full: IEEE Transactions on Fuzzy Systems
+  - short: TNNLS
+    full: IEEE Transactions on Neural Networks and learning systems
+  - short: UAI
+    full: Conference on Uncertainty in Artificial Intelligence AUAI
+  - short: VEE
+    full: International Conference on Virtual Execution Environments
+  - short: VMCAI
+    full: International Conference on Verification, Model Checking and Abstract Interpretation
+  - short: WINE
+    full: Conference on Web and Internet Economics
+  C:
+  - short: 3DV
+    full: International Conference on 3D Vision
+  - short: ACCV
+    full: Asian Conference on Computer Vision
+  - short: ACISP
+    full: Australasia Conference on Information Security and Privacy
+  - short: ACML
+    full: Asian Conference on Machine Learning JMLR
+  - short: ACNS
+    full: International Conference on Applied Cryptography and Network Security
+  - short: ADMA
+    full: International Conference on Advanced Data Mining and Applications
+  - short: AFT
+    full: Advances in Financial Technologies
+  - short: AISTATS
+    full: International Conference on Artificial Intelligence and Statistics JMLR
+  - short: ALT
+    full: International Conference on Algorithmic Learning Theory
+  - short: AMIA
+    full: American Medical Informatics Association Annual Symposium AMIA
+  - short: ANCS
+    full: ACM/IEEE Symposium on Architectures for Networking and Communication Systems
+  - short: APBC
+    full: Asia Pacific Bioinformatics Conference BioMed Central
+  - short: APLAS
+    full: Asian Symposium on Programming Languages and Systems
+  - short: APNet
+    full: Asia-Pacific Workshop on Networking
+  - short: APNOMS
+    full: Asia-Pacific Network Operations and Management Symposium IFIP
+  - short: APPT
+    full: International Symposium on Advanced Parallel Processing Technology
+  - short: APSEC
+    full: Asia-Pacific Software Engineering Conference
+  - short: APWeb
+    full: Asia Pacific Web Conference
+  - short: ASAP
+    full: IEEE International Conference on Application-Specific Systems, Architectures,
+      and Processors
+  - short: AsiaCCS
+    full: ACM Asia Conference on Computer and Communications Security
+  - short: ASP-DAC
+    full: Asia and South Pacific Design Automation Conference
+  - short: ASRU
+    full: Automatic Speech Recognition and Understanding Workshop IEEE SLTC
+  - short: ASSETS
+    full: International ACM SIGACCESS Conference on Computers and Accessibility
+  - short: ATS
+    full: IEEE Asian Test Symposium
+  - short: ATVA
+    full: International Symposium on Automated Technology for Verification and Analysis
+  - short: AVI
+    full: International Working Conference on Advanced Visual Interfaces
+  - short: BlockSys
+    full: International Conference on Blockchain, Artificial Intelligence, and Trustworthy
+      Systems
+  - short: BMVC
+    full: British Machine Vision Conference British Machine Vision Association
+  - short: CAD/Graphics
+    full: International Conference on Computer-Aided Design and Computer Graphics
+      Processing
+  - short: CASA
+    full: International Conference on Computer Animation and Social Agents
+  - short: CASES
+    full: International Conference on Compilers, Architectures, and Synthesis for
+      Embedded Systems
+  - short: CCGRID
+    full: IEEE/ACM International Symposium on Cluster, Cloud and Grid Computing
+  - short: CF
+    full: ACM International Conference on Computing Frontiers
+  - short: CGI
+    full: Computer Graphics International
+  - short: CODASPY
+    full: Conference on Data and Application Security and Privacy
+  - short: CollaborateCom
+    full: 'International Conference on Collaborative Computing: Networking, Applications
+      and Worksharing'
+  - short: COMPSAC
+    full: International Computer Software and Applications Conference
+  - short: CoNLL
+    full: Conference on Computational Natural Language Learning Association for Computational
+      Linguistics
+  - short: CoopIS
+    full: International Conference on Cooperative Information Systems
+  - short: COSIT
+    full: International Conference on Spatial Information Theory
+  - short: CSCloud
+    full: International Conference on Cyber Security and Cloud Computing CSCloud Steering
+      Committee
+  - short: CSCWD
+    full: International Conference on Computer Supported Cooperative Work in Design
+  - short: CT-RSA
+    full: The Cryptographer's Track at RSA Conference
+  - short: CVM
+    full: Computational Visual Media Tsinghua University
+  - short: DAI
+    full: International Conference on Distributed Artificial Intelligence ACM
+  - short: DEXA
+    full: International Conference on Database and Expert System Applications
+  - short: DFRWS
+    full: Digital Forensic Research Workshop
+  - short: DIMVA
+    full: Conference on Detection of Intrusions and Malware & Vulnerability Assessment
+  - short: DIS
+    full: ACM SIGCHI Conference on Designing Interactive Systems
+  - short: DRM
+    full: ACM Workshop on Digital Rights Management
+  - short: EASE
+    full: International Conference on Evaluation and Assessment in Software Engineering
+  - short: ECIR
+    full: European Conference on Information Retrieval
+  - short: ER
+    full: International Conference on Conceptual Modeling
+  - short: ESWC
+    full: Extended Semantic Web Conference
+  - short: ETS
+    full: IEEE European Test Symposium
+  - short: EuroS&P
+    full: IEEE European Symposium on Security and Privacy
+  - short: FC
+    full: Financial Cryptography and Data Security
+  - short: FCCM
+    full: IEEE Symposium on Field-Programmable Custom Computing Machines
+  - short: FG
+    full: IEEE International Conference on Automatic Face and Gesture Recognition
+  - short: FORTE
+    full: International Conference on Formal Techniques for Distributed Objects, Components,
+      and Systems
+  - short: FPL
+    full: International Conference on Field-Programmable Logic and Applications
+  - short: FPT
+    full: International Conference on Field-Programmable Technology
+  - short: GECCO
+    full: Genetic and Evolutionary Computation Conference
+  - short: GI
+    full: Graphics Interface
+  - short: GLOBECOM
+    full: IEEE Global Communications Conference
+  - short: GLSVLSI
+    full: Great Lakes Symposium on VLSI
+  - short: GMP
+    full: Geometric Modeling and Processing
+  - short: GPC
+    full: Conference on Green, Pervasive and Cloud Computing
+  - short: HiPC
+    full: IEEE International Conference on High Performance Computing, Data and Analytics
+  - short: HOTI
+    full: IEEE Symposium on High-Performance Interconnects
+  - short: HotNets
+    full: ACM The Workshop on Hot Topics in Networks
+  - short: HotSec
+    full: USENIX Workshop on Hot Topics in Security
+  - short: HotStorage
+    full: ''
+  - short: HPCC
+    full: IEEE International Conference on High Performance Computing and Communications
+  - short: ICA3PP
+    full: International Conference on Algorithms and Architectures for Parallel Processing
+  - short: ICANN
+    full: International Conference on Artificial Neural Networks
+  - short: ICC
+    full: IEEE International Conference on Communications
+  - short: ICCCN
+    full: IEEE International Conference on Computer Communications and Networks
+  - short: ICDAR
+    full: International Conference on Document Analysis and Recognition
+  - short: ICDF2C
+    full: International Conference on Digital Forensics & Cyber Crime
+  - short: ICECCS
+    full: International Conference on Engineering of Complex Computer Systems
+  - short: ICFEM
+    full: International Conference on Formal Engineering Methods
+  - short: ICIC
+    full: International Conference on Intelligent Computing Springer-Nature
+  - short: ICICS
+    full: International Conference on Information and Communications Security
+  - short: ICIG
+    full: International Conference on Image and Graphics
+  - short: ICIP
+    full: IEEE International Conference on Image Processing
+  - short: ICMI
+    full: ACM International Conference on Multimodal Interaction
+  - short: ICONIP
+    full: International Conference on Neural Information Processing
+  - short: ICPADS
+    full: International Conference on Parallel and Distributed Systems
+  - short: ICPR
+    full: International Conference on Pattern Recognition
+  - short: ICSR
+    full: International Conference on Software Reuse
+  - short: ICSS
+    full: International Conference on Service Science CCF/Springer
+  - short: ICSSP
+    full: International Conference on Software and System Process
+  - short: ICST
+    full: IEEE International Conference on Software Testing, Verification and Validation
+  - short: ICTAI
+    full: IEEE International Conference on Tools with Artificial Intelligence
+  - short: ICVRV
+    full: International Conference on Virtual Reality and Visualization
+  - short: ICWE
+    full: International Conference on Web Engineering
+  - short: ICXR
+    full: CCF International Conference on Extended Reality
+  - short: IDC
+    full: ACM Interaction Design and Children
+  - short: IEEE BigData
+    full: IEEE International Conference on Big Data
+  - short: IEEE CEC
+    full: Congress on Evolutionary Computation
+  - short: IEEE CLOUD
+    full: IEEE International Conference on Cloud Computing
+  - short: IFIP WG 11.9
+    full: IFIP Working Group 11.9 International Conference on Digital Forensics
+  - short: IH&MMSec
+    full: ACM Workshop on Information Hiding and Multimedia Security
+  - short: IJCB
+    full: International Joint Conference on Biometrics
+  - short: IJCNN
+    full: International Joint Conference on Neural Networks
+  - short: IJTCS-FAW
+    full: International Joint Conference on Theoretical Computer Science - Frontier
+      of Algorithmic Wisdom
+  - short: ILP
+    full: International Conference on Inductive Logic Programming
+  - short: IM
+    full: IFIP/IEEE International Symposium on Integrated Network Management IFIP
+  - short: Inscrypt
+    full: International Conference on Information Security and Cryptology
+  - short: INTERACT
+    full: International Conference on Human- Computer Interaction of International
+      Federation for Information Processing IFIP
+  - short: Internetware
+    full: Asia-Pacific Symposium on Internetware
+  - short: IPCCC
+    full: IEEE International Performance Computing and Communications Conference
+  - short: IROS
+    full: IEEE\RSJ International Conference on Intelligent Robots and Systems
+  - short: ISBRA
+    full: International Symposium on Bioinformatics Research and Applications
+  - short: ISC
+    full: Information Security Conference
+  - short: ISCC
+    full: IEEE Symposium on Computers and Communications
+  - short: ISLPED
+    full: International Symposium on Low Power Electronics and Design
+  - short: ISPA
+    full: IEEE International Symposium on Parallel and Distributed Processing with
+      Applications
+  - short: ISPASS
+    full: IEEE International Symposium on Performance Analysis of Systems and Software
+  - short: ISPD
+    full: International Symposium on Physical Design
+  - short: ITC-Asia
+    full: International Test Conference in Asia
+  - short: JCC
+    full: International Conference on JointCloud Computing CCF&IEEE
+  - short: KSEM
+    full: International conference on Knowledge Science, Engineering and Management
+  - short: LCN
+    full: IEEE Conference on Local Computer Networks
+  - short: LOPSTR
+    full: International Symposium on Logic-based Program Synthesis and Transformation
+  - short: MASCOTS
+    full: International Symposium on Modeling, Analysis, and Simulation of Computer
+      and Telecommunication Systems
+  - short: MASS
+    full: IEEE International Conference on Mobile Adhoc and Sensor Systems
+  - short: MDM
+    full: International Conference on Mobile Data Management
+  - short: MEMOCODE
+    full: International Conference on Formal Methods and Models for Co-Design
+  - short: MMAsia
+    full: ACM Multimedia Asia
+  - short: MMM
+    full: International Conference on Multimedia Modeling
+  - short: MobiQuitous
+    full: 'International Conference on Mobile and Ubiquitous Systems: Computing, Networking
+      and Services'
+  - short: MSN
+    full: International Conference on Mobility, Sensing and Networking
+  - short: MSR
+    full: Mining Software Repositories
+  - short: MSWiM
+    full: International Conference on Modeling, Analysis and Simulation of Wireless
+      and Mobile Systems
+  - short: NAS
+    full: International Conference on Networking, Architecture and Storages
+  - short: NCMMSC
+    full: National Conference on Man-Machine Speech Communication CCF
+  - short: Networking
+    full: IFIP International Conferences on Networking IFIP
+  - short: NLPCC
+    full: CCF International Conference on Natural Language Processing and Chinese
+      Computing
+  - short: NOCS
+    full: ACM/IEEE International Symposium on Networks-on-Chip
+  - short: NPC
+    full: IFIP International Conference on Network and Parallel Computing
+  - short: NSPW
+    full: New Security Paradigms Workshop
+  - short: P2P
+    full: IEEE International Conference on Peer-to-Peer Computing
+  - short: PacificVis
+    full: IEEE Pacific Visualization Symposium
+  - short: PAKDD
+    full: Pacific-Asia Conference on Knowledge Discovery and Data Mining
+  - short: PAM
+    full: Passive and Active Measurement Conference
+  - short: PASTE
+    full: ACMSIGPLAN-SIGSOFT Workshop on Program Analysis for Software Tools and Engineering
+  - short: PEPM
+    full: ACM SIGPLAN Workshop on Partial Evaluation and Program Manipulation
+  - short: PETS
+    full: Privacy Enhancing Technologies Symposium
+  - short: PRCV
+    full: Chinese Conference on Pattern Recognition and Computer Vision
+  - short: PRICAI
+    full: Pacific Rim International Conference on Artificial Intelligence
+  - short: QRS
+    full: International Conference on Software Quality, Reliability and Security
+  - short: REFSQ
+    full: 'Requirements Engineering: Foundation for Software Quality'
+  - short: RV
+    full: International Conference on Runtime Verification
+  - short: SAC
+    full: Selected Areas in Cryptography
+  - short: SACMAT
+    full: ACM Symposium on Access Control Models and Technologies
+  - short: SAGT
+    full: International Symposium on Algorithmic Game Theory
+  - short: SCAM
+    full: IEEE International Working Conference on Source Code Analysis and Manipulation
+  - short: SEC
+    full: ACM/IEEE Symposium on Edge Computing
+  - short: SecureComm
+    full: International Conference on Security and Privacy in Communication Networks
+  - short: SEKE
+    full: International Conference on Software Engineering and Knowledge Engineering
+      KSI
+  - short: SIGSPATIAL
+    full: ACM Special Interest Group on Spatial Information
+  - short: SLT
+    full: Spoken Language Technology IEEE SLTC
+  - short: SMC
+    full: IEEE International Conference on Systems, Man, and Cybernetics
+  - short: SMI
+    full: Shape Modeling International
+  - short: SOUPS
+    full: Symposium On Usable Privacy and Security
+  - short: SPIN
+    full: International Symposium on Model Checking of Software
+  - short: SSDBM
+    full: International Conference on Scientific and Statistical Database Management
+  - short: SSE
+    full: IEEE International Conference on Software Services Engineering
+  - short: SSTD
+    full: International Symposium on Spatial and Temporal Databases
+  - short: SYSTOR
+    full: ACM International Systems and Storage Conference
+  - short: TASE
+    full: Theoretical Aspects of Software Engineering Conference
+  - short: TrustCom
+    full: IEEE International Conference on Trust, Security and Privacy in Computing
+      and Communications
+  - short: UIC
+    full: IEEE International Conference on Ubiquitous Intelligence and Computing
+  - short: VRST
+    full: ACM Symposium on Virtual Reality Software and Technology
+  - short: VTS
+    full: IEEE VLSI Test Symposium
+  - short: WAIM
+    full: International Conference on Web Age Information Management
+  - short: WASA
+    full: The International Conference on Wireless Artificial Intelligent Computing
+      Systems and Applications
+  - short: WCNC
+    full: IEEE Wireless Communications and Networking Conference
+  - short: WebDB
+    full: International Workshop on Web and Databases
+  - short: WICSA
+    full: Working IEEE/IFIP Conference on Software Architecture
+  - short: WISA
+    full: Web Information Systems and Applications
+  - short: WiSec
+    full: ACM Conference on Security and Privacy in Wireless and Mobile Networks
+  - short: WoWMoM
+    full: IEEE International Symposium on a World of Wireless, Mobile and Multimedia
+      Networks

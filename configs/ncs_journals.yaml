@@ -1,0 +1,49 @@
+main_exact:
+  - nature
+  - science
+  - cell
+
+sub_exact:
+  # Nature portfolio (examples)
+  - nature communications
+  - nature medicine
+  - nature biotechnology
+  - nature genetics
+  - nature materials
+  - nature nanotechnology
+  - nature neuroscience
+  - nature immunology
+  - nature methods
+  - nature machine intelligence
+  - nature cancer
+  - nature energy
+  - nature photonics
+  - nature chemistry
+  - nature physics
+
+  # Science portfolio (AAAS)
+  - science advances
+  - science translational medicine
+  - science immunology
+  - science robotics
+  - science signaling
+
+  # Cell Press (examples)
+  - cancer cell
+  - molecular cell
+  - cell stem cell
+  - cell metabolism
+  - cell host microbe
+  - cell systems
+  - developmental cell
+  - cell reports
+  - cell reports medicine
+  - cell reports physical science
+  - cell reports methods
+
+sub_prefix:
+  - nature
+  - science
+  - cell
+
+manual_overrides: {}

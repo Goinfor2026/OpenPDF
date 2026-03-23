@@ -1,0 +1,108 @@
+document_type: degree
+author: Miao Jiang
+author_zh_rule_desc: 姜淼
+target_fields:
+  - University Name
+  - Graduate Name
+  - Graduation Time
+  - Major
+  - Degree Type
+
+text_box_style:
+  font_size: 10
+  font_zh: 'C:\Windows\Fonts\simsun.ttc'
+  font_en: 'C:\Windows\Fonts\times.ttf'
+  line_height: 1.0
+  padding: 2
+  max_width: 260
+  journal_max_width: 340
+  min_width: 100
+
+layout:
+  min_gap: 14
+  gap_levels: [14, 24, 34, 49]
+  page_margin: 12
+  max_distance: 400
+  max_radius_ratio: 0.5
+  radius_step: 24
+  fallback2_shrink_factor: 0.8
+  fallback2_steps: 3
+  fallback3_font_sizes: [10, 9, 8]
+  safety_step: 8
+  disable_discrete_position_bonus: true
+  disable_edge_bonus: true
+  soft_text_overlap_penalty: 120
+
+arrow:
+  anchor_points_per_edge: 5
+  line_width: 1
+  head_len: 5
+  head_angle_deg: 18
+  bonus_start_non_corner: 8
+  bonus_end_non_corner: 8
+  bonus_both_non_corner: 10
+  eps: 1e-6
+
+render:
+  dpi: 200
+  max_pages: 1
+
+prompt: |
+  你是一个版面信息抽取助手。你看到的是学位证书或毕业证书整页图片。
+
+  请定位并提取以下区域，并返回它们在整页上的归一化坐标 bbox_norm（原点左上角，x 向右，y 向下）：
+
+  1) University Name（学校名称）
+  - bbox_norm：框住学校名称原文区域
+  - text：只输出学校主体名称，不要包含机构或修饰短语
+  - text_en：输出英文翻译
+  - text_zh：输出中文翻译（若原文即中文则原样输出）
+
+  2) Graduate Name（毕业人姓名，仅针对 {author}）
+  - bbox_norm：只框出 {author} 对应姓名原文
+  - text：输出原文
+  - text_en：输出英文或拼音
+  - text_zh：输出中文译名；若提供指定译名 {author_zh_rule_desc}，必须严格使用
+
+  3) Graduation Time（毕业时间）
+  - bbox_norm：框住毕业时间文本区域
+  - text：输出原文日期表达
+  - text_en：输出对应英文写法
+  - text_zh：统一输出中文日期格式
+
+  4) Major（专业）
+  - bbox_norm：框住专业名称原文区域
+  - text：输出原文
+  - text_en：输出英文翻译
+  - text_zh：输出中文翻译
+  - 若证书未明确给出专业，或该字段与 Degree Type 完全相同，则返回空字符串
+
+  5) Degree Type（学位类型）
+  - bbox_norm：框住学位类型原文区域
+  - text：输出原文
+  - text_en：输出英文翻译
+  - text_zh：输出中文表达
+
+  6) 额外正文障碍框（仅用于后续布局，必须返回）
+  - 对页面中除以上 5 个目标字段之外的其它正文、段落、说明文字、机构说明、页脚说明等，尽量按较大文本块返回其坐标
+  - 这些项用于避免标注文本框压到正文，不用于实际标注
+  - 统一使用：`label="Text Obstacle"`，`kind="obstacle"`
+  - 这些项只需要返回 `bbox_norm`，不要返回 `text`、`text_en`、`text_zh`
+
+  硬性要求：
+  - bbox_norm 必须为 [x0,y0,x1,y1] 且 0<=x0<x1<=1, 0<=y0<y1<=1
+  - bbox_norm 必须尽量贴合目标文字最小外接框
+  - 若找不到：bbox_norm=null，text=""，text_en=""，text_zh=""
+  - 只输出严格 JSON，不要解释，不要代码块
+
+  输出 JSON：
+  {
+    "items": [
+      {"label":"University Name","bbox_norm":[x0,y0,x1,y1],"text":"...","text_en":"...","text_zh":"..."},
+      {"label":"Graduate Name","bbox_norm":[x0,y0,x1,y1],"text":"...","text_en":"...","text_zh":"..."},
+      {"label":"Graduation Time","bbox_norm":[x0,y0,x1,y1],"text":"...","text_en":"...","text_zh":"..."},
+      {"label":"Major","bbox_norm":[x0,y0,x1,y1],"text":"...","text_en":"...","text_zh":"..."},
+      {"label":"Degree Type","bbox_norm":[x0,y0,x1,y1],"text":"...","text_en":"...","text_zh":"..."},
+      {"label":"Text Obstacle","kind":"obstacle","bbox_norm":[x0,y0,x1,y1]}
+    ]
+  }

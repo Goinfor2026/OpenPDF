@@ -1,0 +1,605 @@
+version: CCF-2026-03
+document_type: journal
+source_pdf: runs/workspace/ccf_2026_v7.pdf
+tiers:
+  A:
+  - short: AI
+    full: Artificial Intelligence
+  - short: Bioinformatics
+    full: Oxford University Press
+  - short: IANDC
+    full: Information and Computation
+  - short: IJCV
+    full: International Journal of Computer Vision
+  - short: IJHCS
+    full: International Journal of Human-Computer Studies
+  - short: JACM
+    full: Journal of the ACM
+  - short: JMLR
+    full: Journal of Machine Learning Research
+  - short: JSAC
+    full: IEEE Journal on Selected Areas in Communications
+  - short: Proc. IEEE
+    full: Proceedings of the IEEE
+  - short: SCIS
+    full: Science China Information Sciences Science in China Press/Springer
+  - short: SICOMP
+    full: SIAM Journal on Computing
+  - short: TACO
+    full: ACM Transactions on Architecture and Code Optimization
+  - short: TC
+    full: IEEE Transactions on Computers
+  - short: TCAD
+    full: IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+  - short: TDSC
+    full: IEEE Transactions on Dependable and Secure Computing
+  - short: TIFS
+    full: IEEE Transactions on Information Forensics and Security
+  - short: TIP
+    full: IEEE Transactions on Image Processing
+  - short: TIT
+    full: IEEE Transactions on Information Theory
+  - short: TKDE
+    full: IEEE Transactions on Knowledge and Data Engineering
+  - short: TMC
+    full: IEEE Transactions on Mobile Computing
+  - short: TMM
+    full: IEEE Transactions on Multimedia
+  - short: TOCHI
+    full: ACM Transactions on Computer-Human Interaction
+  - short: TOCS
+    full: ACM Transactions on Computer Systems
+  - short: TODS
+    full: ACM Transactions on Database Systems
+  - short: TOG
+    full: ACM Transactions on Graphics
+  - short: TOIS
+    full: ACM Transactions on Information Systems
+  - short: TON
+    full: IEEE/ACM Transactions on Networking
+  - short: TOPLAS
+    full: ACM Transactions on Programming Languages and Systems
+  - short: TOS
+    full: ACM Transactions on Storage
+  - short: TOSEM
+    full: ACM Transactions on Software Engineering and Methodology
+  - short: TPAMI
+    full: IEEE Transactions on Pattern Analysis and Machine Intelligence
+  - short: TPDS
+    full: IEEE Transactions on Parallel and Distributed Systems
+  - short: TSC
+    full: IEEE Transactions on Services Computing
+  - short: TSE
+    full: IEEE Transactions on Software Engineering
+  - short: TVCG
+    full: IEEE Transactions on Visualization and Computer Graphics
+  - short: VLDBJ
+    full: The VLDB Journal
+  B:
+  - short: AEI
+    full: Advanced Engineering Informatics
+  - short: Algorithmica
+    full: ''
+  - short: ASE
+    full: Automated Software Engineering
+  - short: BCRA
+    full: 'Blockchain: Research and Applications /Elsevier'
+  - short: Briefings
+    full: Oxford University Press
+  - short: CAD
+    full: Computer-Aided Design
+  - short: CAGD
+    full: Computer Aided Geometric Design
+  - short: CC
+    full: Computational Complexity
+  - short: CCF TPCI
+    full: CCF Transactions on Pervasive Computing and Interaction CCF
+  - short: CGF
+    full: Computer Graphics Forum
+  - short: CIDR
+    full: Conference on Innovative Data Systems Research Online Proceeding
+  - short: CIKM
+    full: ACM International Conference on Information and Knowledge Management
+  - short: CN
+    full: Computer Networks
+  - short: Cognition Cognition
+    full: ''
+  - short: Computers & Security
+    full: ''
+  - short: CSCW
+    full: Computer Supported Cooperative Work
+  - short: CVMJ
+    full: Computational Visual Media Tsinghua University/Springer
+  - short: Cybersecurity
+    full: ''
+  - short: DASFAA
+    full: International Conference on Database Systems for Advanced Applications
+  - short: Designs, Codes and Cryptography
+    full: ''
+  - short: DKE
+    full: Data & Knowledge Engineering
+  - short: DMKD
+    full: Data Mining and Knowledge Discovery
+  - short: DSE
+    full: Data Science and Engineering CCF/ Springer Nature
+  - short: ECML-PKDD
+    full: European Conference on Machine Learning and Principles and Practice of Knowledge
+      Discovery in Databases
+  - short: EDBT
+    full: International Conference on Extending Database Technology
+  - short: EJIS
+    full: European Journal of Information Systems
+  - short: ESE
+    full: Empirical Software Engineering
+  - short: FAC
+    full: Formal Aspects of Computing
+  - short: FCS
+    full: Frontiers of Computer Science Higher Education Press
+  - short: FMSD
+    full: Formal Methods in System Design
+  - short: GeoInformatica
+    full: ''
+  - short: HCI
+    full: Human-Computer Interaction Taylor & Francis
+  - short: ICDM
+    full: IEEE International Conference on Data Mining
+  - short: ICDT
+    full: International Conference on Database Theory
+  - short: IETS
+    full: IET Software IET
+  - short: IJHCI
+    full: International Journal of Human-Computer Interaction Taylor & Francis
+  - short: Information Sciences
+    full: ''
+  - short: INFORMS
+    full: INFORMS Journal on Computing INFORMS
+  - short: IPM
+    full: Information Processing and Management
+  - short: IS
+    full: Information Systems
+  - short: IST
+    full: Information and Software Technology Cambridge
+  - short: ISWC
+    full: IEEE International Semantic Web Conference
+  - short: IWC
+    full: Interacting with Computers University Press
+  - short: JAIR
+    full: Journal of Artificial Intelligence Research
+  - short: JAMIA
+    full: Journal of the American Medical Informatics Association BMJ Journals
+  - short: JASA
+    full: The Journal of the Acoustical Society of America AIP
+  - short: JASIST
+    full: Journal of the Association for Information Science and Technology
+  - short: JCS
+    full: Journal of Computer Security
+  - short: JCSS
+    full: Journal of Computer and System Sciences
+  - short: JCST
+    full: Journal of Computer Science and Technology SCIENCE PRESS/Springer
+  - short: JFP
+    full: Journal of Functional Programming University Press
+  - short: JGO
+    full: Journal of Global Optimization
+  - short: JPDC
+    full: Journal of Parallel and Distributed Computing
+  - short: JSA
+    full: 'Journal of Systems Architecture: Embedded Software Design'
+  - short: JSC
+    full: Journal of Symbolic Computation
+  - short: JSLHR
+    full: Journal of Speech, Language, and Hearing Research American Speech- Language
+      Hearing Association
+  - short: JSS
+    full: Journal of Systems and Software
+  - short: JWS
+    full: Journal of Web Semantics
+  - short: KAIS
+    full: Knowledge and Information Systems
+  - short: Machine Learning
+    full: ''
+  - short: MSCS
+    full: Mathematical Structures in Computer Science University Press
+  - short: Neural Computation
+    full: ''
+  - short: Neural Networks
+    full: ''
+  - short: Parallel Computing
+    full: ''
+  - short: Performance
+    full: ''
+  - short: PLOS
+    full: Public Library of Science
+  - short: PODS
+    full: ACM SIGMOD-SIGACT-SIGAI Symposium on Principles of Database Systems
+  - short: PR
+    full: Pattern Recognition
+  - short: RE
+    full: Requirements Engineering
+  - short: RecSys
+    full: ACM Conference on Recommender Systems
+  - short: SCP
+    full: Science of Computer Programming
+  - short: SDM
+    full: SIAM International Conference on Data Mining
+  - short: SIIMS
+    full: SIAM Journal on Imaging Sciences
+  - short: SoSyM
+    full: Software and Systems Modeling
+  - short: SPE
+    full: 'Software: Practice and Experience'
+  - short: SPECOM
+    full: Speech Communication
+  - short: STVR
+    full: Software Testing, Verification and Reliability
+  - short: TAAS
+    full: ACM Transactions on Autonomous and Adaptive Systems
+  - short: TACL
+    full: Transactions of the Association for Computational Linguistics The Association
+      for Computational Linguistics
+  - short: TALG
+    full: ACM Transactions on Algorithms
+  - short: TASAE
+    full: IEEE Transactions on Automation Science and Engineering
+  - short: TCBB
+    full: IEEE/ACM Transactions on Computational Biology and Bioinformatics IEEE/ACM
+  - short: TCC
+    full: IEEE Transactions on Cloud Computing
+  - short: TCOM
+    full: IEEE Transactions on Communications
+  - short: TCS
+    full: Theoretical Computer Science
+  - short: TCSVT
+    full: IEEE Transactions on Circuits and Systems for Video Technology
+  - short: TECS
+    full: ACM Transactions on Embedded Computing Systems
+  - short: TGARS
+    full: IEEE Transactions on Geoscience and Remote Sensing
+  - short: The Computer Journal
+    full: Oxford University Press
+  - short: TITS
+    full: IEEE Transactions on Intelligent Transportation Systems
+  - short: TKDD
+    full: ACM Transactions on Knowledge Discovery from Data
+  - short: TMI
+    full: IEEE Transactions on Medical Imaging
+  - short: TOCL
+    full: ACM Transactions on Computational Logic
+  - short: TODAES
+    full: ACM Transactions on Design Automation of Electronic Systems
+  - short: TOIT
+    full: ACM Transactions on Internet Technology
+  - short: TOMM
+    full: ACM Transactions on Multimedia Computing, Communications and Applications
+  - short: TOMS
+    full: ACM Transactions on Mathematical Software
+  - short: TOPS
+    full: ACM Transactions on Privacy and Security
+  - short: TOSN
+    full: ACM Transactions on Sensor Networks
+  - short: TR
+    full: IEEE Transactions on Robotics
+  - short: TRETS
+    full: ACM Transactions on Reconfigurable Technology and Systems
+  - short: TSMC
+    full: 'IEEE Transactions on Systems, Man,and Cybernetics: Systems'
+  - short: TVLSI
+    full: IEEE Transactions on Very Large Scale Integration (VLSI) Systems
+  - short: TWC
+    full: IEEE Transactions on Wireless Communications
+  - short: TWEB
+    full: ACM Transactions on the Web
+  - short: UMUAI
+    full: User Modeling and User-Adapted Interaction
+  - short: WISE
+    full: Web Information Systems Engineering Conference
+  - short: WSDM
+    full: ACM International Conference on Web Search and Data Mining
+  - short: WWW
+    full: World Wide Web
+  C:
+  - short: ACM DLT
+    full: 'ACM Distributed Ledger Technologies: Research and Practice trier.de/db/journals/distribledger/index.html'
+  - short: ACTA
+    full: Acta Informatica
+  - short: Ad Hoc Networks
+    full: ''
+  - short: AIM
+    full: Artificial Intelligence in Medicine
+  - short: APAL
+    full: Annals of Pure and Applied Logic
+  - short: Applied Intelligence
+    full: ''
+  - short: Artificial Life
+    full: ''
+  - short: BIT
+    full: Behaviour & Information Technology Taylor & Francis
+  - short: BMC Bioinformatics
+    full: BioMed Central
+  - short: C&G
+    full: Computers & Graphics
+  - short: CAVW
+    full: Computer animation & virtual worlds
+  - short: CC
+    full: Computer Communications
+  - short: CCF- THPC
+    full: CCF Transactions on High Performance Computing
+  - short: CGTA
+    full: 'Computational Geometry: Theory and Applications'
+  - short: CL
+    full: Computer Languages, Systems and Structures
+  - short: CLSR
+    full: Computer Law & Security Review
+  - short: Computational
+    full: ''
+  - short: Computer
+    full: ''
+  - short: Concurrency
+    full: ''
+  - short: Connection Science
+    full: Taylor & Francis
+  - short: CSL
+    full: Computer Science Logic
+  - short: Cybernetics
+    full: Taylor & Francis
+  - short: DAM
+    full: Discrete Applied Mathematics
+  - short: DC
+    full: Distributed Computing
+  - short: DCG
+    full: Discrete & Computational Geometry
+  - short: DPD
+    full: Distributed and Parallel Databases
+  - short: DSAA
+    full: IEEE International Conference on Data Science and Advanced Analytics
+  - short: DSS
+    full: Decision Support Systems
+  - short: EAAI
+    full: Engineering Applications of Artificial
+  - short: ESWA
+    full: Expert Systems with Applications
+  - short: EURASIP
+    full: ''
+  - short: FGCS
+    full: Future Generation Computer Systems
+  - short: FITEE
+    full: Frontiers of Information Technology & Electronic Engineering
+  - short: FSCD RTA
+    full: International Conference on Formal Structures for Computation and Deduction
+      Dagstuhl Leibniz LIPIcs
+  - short: FSTTCS
+    full: Foundations of Software Technology and Theoretical Computer Science Indian
+      Association for Research in Computing Science
+  - short: FUIN
+    full: Fundamenta Informaticae
+  - short: Fuzzy
+    full: ''
+  - short: GMOD
+    full: Graphical Models
+  - short: HCC
+    full: High-Confidence Computing
+  - short: HEALTH
+    full: ACM Transactions on Computing for Healthcare trier.de/db/journals/health/index.html
+  - short: I&M
+    full: Information & Management
+  - short: ICTAC
+    full: International Colloquium on Theoretical Aspects of Computing
+  - short: IDA
+    full: Intelligent Data Analysis
+  - short: IET
+    full: IET
+  - short: IET Communications
+    full: IET
+  - short: IET-CVI
+    full: IET Computer Vision IET
+  - short: IET-IPR
+    full: IET Image Processing IET
+  - short: IJCIA
+    full: International Journal of Computational Intelligence and Applications World
+      Scientific
+  - short: IJCIS
+    full: International Journal of Cooperative Information Systems World Scientific
+  - short: IJDAR
+    full: International Journal on Document Analysis and Recognition
+  - short: IJGIS
+    full: International Journal of Geographical Information Science Taylor & Francis
+  - short: IJICS
+    full: International Journal of Information and Computer Security Inderscience
+  - short: IJIS
+    full: International Journal of Intelligent Systems
+  - short: IJISP
+    full: International Journal of Information Security and Privacy IGI Global
+  - short: IJKM
+    full: International Journal of Knowledge Management IGI
+  - short: IJNS
+    full: International Journal of Neural Systems World Scientific
+  - short: IJPRAI
+    full: International Journal of Pattern Recognition and Artificial Intelligence
+      World Scientific
+  - short: IJSEKE
+    full: International Journal of Software Engineering and Knowledge Engineering
+      World Scientific
+  - short: IJSWIS
+    full: International Journal on Semantic Web and Information Systems IGI
+  - short: IJUFKS
+    full: International Journal of Uncertainty, Fuzziness and Knowledge-Based Systems
+      World Scientific
+  - short: IMAGE
+    full: 'Signal Processing: Image Communication'
+  - short: IMCS
+    full: Information and Computer Security Emerald
+  - short: Integration
+    full: Integration, the VLSI Journal
+  - short: Intelligence
+    full: Blackwell
+  - short: IOT
+    full: IEEE Internet of Things Journal
+  - short: IPCO
+    full: International Conference on Integer Programming and Combinatorial Optimization
+  - short: IPL
+    full: Information Processing Letters
+  - short: IR
+    full: Information Retrieval Journal
+  - short: ISAAC
+    full: International Symposium on Algorithms and Computation
+  - short: IVC
+    full: Image and Vision Computing
+  - short: JATS
+    full: ACM Journal on Autonomous Transportation Systems
+  - short: JBHI
+    full: IEEE Journal of Biomedical and Health Informatics
+  - short: JBI
+    full: Journal of Biomedical Informatics Informatics
+  - short: JCIS
+    full: Journal of Computer Information Systems IACIS
+  - short: JCOMPLEXI TY
+    full: Journal of Complexity
+  - short: JDM
+    full: Journal of Database Management IGI-Global
+  - short: JETAI
+    full: Journal of Experimental and Theoretical Artificial Intelligence Taylor &
+      Francis
+  - short: JETC
+    full: ACM Journal on Emerging Technologies in Computing Systems
+  - short: JETTA
+    full: Journal of Electronic Testing-Theory and Applications
+  - short: JGC
+    full: Journal of Grid computing
+  - short: JGITM
+    full: Journal of Global Information Technology Management Ivy League Publishing
+  - short: JIIS
+    full: Journal of Intelligent Information Systems
+  - short: JISA
+    full: Journal of Information Security and Applications
+  - short: JLAMP
+    full: Journal of Logical and Algebraic Methods in Programming
+  - short: JNCA
+    full: Journal of Network and Computer Applications
+  - short: JSIS
+    full: The Journal of Strategic Information Systems
+  - short: JSL
+    full: The Journal of Symbolic Logic Association for Symbolic Logic
+  - short: JVCIR
+    full: Journal of Visual Communication and Image Representation
+  - short: JWE
+    full: Journal of Web Engineering Rinton Press
+  - short: KBS
+    full: Knowledge-Based Systems
+  - short: LMCS
+    full: Logical Methods in Computer Science LMCS
+  - short: LOGCOM
+    full: Journal of Logic and Computation University Press
+  - short: Machine
+    full: ''
+  - short: Machine Translation
+    full: ''
+  - short: Medical
+    full: ''
+  - short: MFCS
+    full: International Conference on Mathematical Foundations of Computer Science
+  - short: MONET
+    full: Mobile Networks and Applications
+  - short: MS
+    full: Multimedia Systems
+  - short: MTA
+    full: Multimedia Tools and Applications
+  - short: Natural Computing
+    full: ''
+  - short: NCA
+    full: Neural Computing and Applications
+  - short: Networks
+    full: ''
+  - short: Neurocomputing
+    full: ''
+  - short: NLE
+    full: Natural Language Engineering University Press
+  - short: NPL
+    full: Neural Processing Letters
+  - short: PAA
+    full: Pattern Analysis and Applications
+  - short: PACM PL
+    full: Proceedings of the ACM on Programming Languages
+  - short: PACMHCI
+    full: Proceedings of the ACM on Human-Computer Interaction
+  - short: PMC
+    full: Pervasive and Mobile Computing
+  - short: PPNA
+    full: Peer-to-Peer Networking and Applications
+  - short: PRL
+    full: Pattern Recognition Letters
+  - short: PUC
+    full: Personal and Ubiquitous Computing
+  - short: RTS
+    full: Real-Time Systems
+  - short: SCN
+    full: Security and Communication Networks
+  - short: SETTA
+    full: 'International Symposium on Software Engineering: Theories, Tools, and Applications'
+  - short: SIDMA
+    full: SIAM Journal on Discrete Mathematics
+  - short: SIGPRO
+    full: Signal Processing
+  - short: SOCA
+    full: Service Oriented Computing and Applications
+  - short: Soft Computing
+    full: ''
+  - short: SPL
+    full: IEEE Signal Processing Letters
+  - short: SQJ
+    full: Software Quality Journal
+  - short: STACS
+    full: Symposium on Theoretical Aspects of Computer Science
+  - short: STTT
+    full: International Journal of Software Tools for Technology Transfer
+  - short: TALLIP
+    full: ACM Transactions on Asian and Low-Resource Language Information Processing
+  - short: TBD
+    full: IEEE Transactions on Big Data
+  - short: TCASI
+    full: 'IEEE Transactions on Circuits and Systems I: Regular Papers'
+  - short: TCPS
+    full: ACM Transactions on Cyber-Physical Systems
+  - short: TCSS
+    full: IEEE Transactions on Computational Social Systems
+  - short: TELO
+    full: ACM Transactions on Evolutionary Learning and Optimization
+  - short: TG
+    full: IEEE Transactions on Games
+  - short: Theory
+    full: ''
+  - short: THRI
+    full: ACM Transactions on Human-Robot Interaction
+  - short: TII
+    full: IEEE Transactions on Industrial Informatics
+  - short: TIIS
+    full: ACM Transactions on Interactive Intelligent Systems
+  - short: TIOT
+    full: ACM Transactions on Internet of Things
+  - short: TIST
+    full: ACM Transactions on Intelligent Systems and Technology
+  - short: TJSC
+    full: The Journal of Supercomputing
+  - short: TNSM
+    full: IEEE Transactions on Network and Service Management
+  - short: TOCE
+    full: ACM Transactions on Computing Education
+  - short: TORS
+    full: ACM Transactions on Recommender Systems
+  - short: TPLP
+    full: Theory and Practice of Logic Programming University Press
+  - short: TQC
+    full: ACM Transactions in Quantum Computing
+  - short: TSUSC
+    full: IEEE Transactions on Sustainable Computing
+  - short: TVC
+    full: The Visual Computer
+  - short: VI
+    full: Visual Informatics
+  - short: VRIH
+    full: Virtual Reality & Intelligent Hardware
+  - short: WCMC
+    full: Wireless Communications and Mobile Computing
+  - short: WI
+    full: Web Intelligence
+  - short: Wireless Networks
+    full: ''
